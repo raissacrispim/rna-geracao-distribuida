@@ -24,6 +24,8 @@ Uma rede neural do tipo **MLP** prevê a **potência acumulada de geração dist
 - A potência acumulada do ano corrente tem correlação quase perfeita com a saída (r = 0,9995), o que facilita a previsão e eleva o R².
 - A validação cruzada embaralha os anos; para séries temporais, uma divisão cronológica (por exemplo, `TimeSeriesSplit`) é mais rigorosa.
 - O modelo usa apenas variáveis internas do setor, sem fatores externos como preço dos módulos, tarifas e política de incentivos.
+- A rede prevê valores negativos para alguns anos de baixa potência, com erros relativos elevados nesses casos; o R² alto é dominado pelos anos recentes, de maior potência.
+- Os cenários hipotéticos de 2026–2028 usam entradas muito acima da faixa dos dados de treino (por exemplo, número de novos empreendimentos), e as previsões resultantes não são confiáveis por exigirem extrapolação.
 
 ## Como executar
 
